@@ -8,6 +8,6 @@ Sou a **Flávia**, engenheira de software full stack e web designer. Desenho int
 | :--- | :--- |
 | Design de interfaces | Figma |
 | Front-end | Vue.js · Nuxt · TypeScript · JavaScript · HTML · SCSS |
-| Back-end e conteúdo | PHP · Node.js · WordPress · Sanity |
+| Back-end e conteúdo | PHP · Node.js |
 
 [Explore meus projetos ↗](https://github.com/flaviafreitas?tab=repositories)　·　[LinkedIn ↗](https://www.linkedin.com/in/fl%C3%A1via-freitas/)　·　[Me escreva ↗](mailto:flaviarobertasf@gmail.com)
